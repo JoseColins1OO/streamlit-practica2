@@ -72,7 +72,7 @@ with col_data:
 st.divider()
 
 # --- 5. PREDICCIÓN Y RESULTADOS ---
-st.subheader("🎯 Resultado de la Clasificación")
+st.subheader("Resultado de la Clasificación")
 
 # Realizar la predicción
 prediction_idx = dtree.predict(df_input)[0]
