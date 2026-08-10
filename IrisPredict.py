@@ -29,7 +29,7 @@ def get_trained_model():
 dtree, irisData = get_trained_model()
 
 # --- 2. ENCABEZADO ---
-st.title("Clasificador de Flores Iris")
+st.title("Clasificador de Flores Iris - José Manuel Colín Aguilar")
 st.markdown("""
 Ajusta las medidas del sépalo y pétalo en la barra lateral para identificar si la flor pertenece a la especie **Setosa**, **Versicolor** o **Virginica**.
 """)
